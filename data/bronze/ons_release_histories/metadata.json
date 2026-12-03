@@ -1,0 +1,48 @@
+{
+  "fetches": [
+    {
+      "file": "ew_mye_previous_releases__fetched_2026-12-03T225940Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/populationestimatesforenglandandwales/previousreleases",
+      "description": "Release history: Population estimates for England and Wales (country, region, LA by single year of age and sex).",
+      "fetched_utc": "2026-12-03T225940Z",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 49126,
+      "sha256": "4272a29bf77ab60c456ca69a4aac503695763575a101fceb62047793bc9e7c1f",
+      "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "uk_mye_previous_releases__fetched_2026-12-03T225943Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/previousreleases",
+      "description": "Release history: Population estimates for the UK, England, Wales, Scotland and Northern Ireland.",
+      "fetched_utc": "2026-12-03T225943Z",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 61501,
+      "sha256": "5707df082f762a85bb1fadee4f897d0065f1f3ff52a52aeda82eac556ae0c7d8",
+      "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "sape_previous_releases__fetched_2026-12-03T225947Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualsmallareapopulationestimates/previousreleases",
+      "description": "Release history: small area population estimates (OA, LSOA, MSOA, health geographies incl. ICB).",
+      "fetched_utc": "2026-12-03T225947Z",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 62378,
+      "sha256": "d630c163786360703d10b00f6a710276a46dfb543f80c30e0c2e5264750c9588",
+      "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "provisional_uk_previous_releases__fetched_2026-12-03T225950Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/provisionalpopulationestimatefortheuk/previousreleases",
+      "description": "Release history: Provisional population estimate for the UK.",
+      "fetched_utc": "2026-12-03T225950Z",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 45500,
+      "sha256": "d5b4a361d8cda7585b6c2b55226c81972f5c3af24f515cd17c03253cb003a971",
+      "licence": "Open Government Licence v3.0"
+    }
+  ]
+}

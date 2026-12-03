@@ -1,0 +1,26 @@
+{
+  "fetches": [
+    {
+      "file": "ew_mye_mid2025__fetched_2026-12-03T225953Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/populationestimatesforenglandandwales/mid2025",
+      "description": "Population estimates for England and Wales: mid-2025 (29 Jul 2026).",
+      "fetched_utc": "2026-12-03T225953Z",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 101881,
+      "sha256": "d7734e3158055c2e10aa174df8477ac0e1e6cc53068a7a9c9327aa0f28581cad",
+      "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "ew_mye_mid2024__fetched_2026-12-03T225956Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/populationestimatesforenglandandwales/mid2024",
+      "description": "Population estimates for England and Wales: mid-2024 (30 Jul 2025).",
+      "fetched_utc": "2026-12-03T225956Z",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 92206,
+      "sha256": "30afc1ae5f3e77a9ce1a6cebcba069831afcc6405117d7508b7b23251308c224",
+      "licence": "Open Government Licence v3.0"
+    }
+  ]
+}

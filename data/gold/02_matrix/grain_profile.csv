@@ -1,0 +1,13 @@
+year,row,areas,sums_to_england,age_grain,sex,file,england_total
+mid-2024,UK,1,,single year,yes,mye24tablesuk,
+mid-2024,England,1,True,single year,yes,mye24tablesuk,58620101.0
+mid-2024,Region,9,True,single year,yes,mye24tablesuk,
+mid-2024,Local authority,296,True,single year,yes,mye24tablesuk,
+mid-2024,Single year of age × sex (LA),592,True,91 single-year bands (0 to 90 and over) × 2 sexes,yes,mye24tablesuk,
+mid-2025,UK,1,,single year,yes,mye25tablesuk,
+mid-2025,England,1,True,single year,yes,mye25tablesuk,58834812.0
+mid-2025,Region,9,True,single year,yes,mye25tablesuk,
+mid-2025,Local authority,296,True,single year,yes,mye25tablesuk,
+mid-2025,Single year of age × sex (LA),592,True,91 single-year bands (0 to 90 and over) × 2 sexes,yes,mye25tablesuk,
+mid-2025,ICB,36,True,91 single-year bands × 2 sexes,yes,sapeicb20222025,
+mid-2025,MSOA,6856,True,19 five-year bands × 2 sexes (accredited); single year as supporting info,yes,sapemsoaquinaryage20222025,

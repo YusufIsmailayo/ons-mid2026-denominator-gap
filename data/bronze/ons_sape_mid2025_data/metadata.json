@@ -1,0 +1,26 @@
+{
+  "fetches": [
+    {
+      "file": "sapeicb20222025__fetched_2026-12-03T230101Z.xlsx",
+      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/clinicalcommissioninggroupmidyearpopulationestimates/mid2025includingrevisedmid2022tomid2024dec2026integratedcareboards2026geography/sapeicb20222025.xlsx",
+      "description": "Health geographies, ICB 2026 geography, mid-2022 to mid-2025 (1 Dec 2026).",
+      "fetched_utc": "2026-12-03T230101Z",
+      "http_status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;charset=utf-8",
+      "bytes": 526929,
+      "sha256": "4f4c11bf6594a416709ff53860c5cc6b054950b07fd8864407114a4afddae4fa",
+      "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "sapemsoaquinaryage20222025__fetched_2026-12-03T230107Z.xlsx",
+      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimatesnationalstatistics/mid2025includingrevisedmid2022tomid2024dec2026/sapemsoaquinaryage20222025.xlsx",
+      "description": "MSOA by five-year age and sex, mid-2022 to mid-2025 (1 Dec 2026), accredited.",
+      "fetched_utc": "2026-12-03T230107Z",
+      "http_status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;charset=utf-8",
+      "bytes": 7048538,
+      "sha256": "b97703b54c7dba4e3b8d5e289b838107859ce7e82aa677d05db1b3fc4b99dfe4",
+      "licence": "Open Government Licence v3.0"
+    }
+  ]
+}

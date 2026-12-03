@@ -1,0 +1,9 @@
+check,lhs,rhs,residual,tolerance,pass
+"mid-2026: births − deaths + net migration = 80,000",80000,80000,0,0,True
+"mid-2026: base (69,484,000) + change = published total",69564000,69564000,0,0,True
+mid-2026: net migration in bulletin = LTIM bulletin,77000,77000,0,0,True
+mid-2026: UKPOP 2026 = published total,69564000,69564000,0,0,True
+mid-2026: UKPOP 2026 − UKPOP 2025 ≈ component change,80100,80000,100,500,True
+"mid-2026: bulletin base = UKPOP 2025, to nearest 1,000",69484000,69484000,0,0,True
+mid-2025 provisional: base + change = its published total,69487000,69487000,0,0,True
+"fairness: provisional − final mid-2025 (bulletins, rounded)",3000,3000,0,0,True

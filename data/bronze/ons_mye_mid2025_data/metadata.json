@@ -1,0 +1,26 @@
+{
+  "fetches": [
+    {
+      "file": "mye25tablesuk__fetched_2026-12-03T230054Z.xlsx",
+      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesforukenglandandwalesscotlandandnorthernireland/mid2025/mye25tablesuk.xlsx",
+      "description": "MYE mid-2025 tables, UK (1 Oct 2026): country, region, LA, by single year of age and sex.",
+      "fetched_utc": "2026-12-03T230054Z",
+      "http_status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;charset=utf-8",
+      "bytes": 1026940,
+      "sha256": "8ae244e3341257ecccaee55f4973fe12f46afe6656ead6c1a9ed3f4f8585e40f",
+      "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "mye24tablesuk__fetched_2026-12-03T230058Z.xlsx",
+      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesforukenglandandwalesscotlandandnorthernireland/mid2024/mye24tablesuk.xlsx",
+      "description": "MYE mid-2024 tables, UK (26 Sep 2025, pre-revision): the mid-2024 column's original LA-level release.",
+      "fetched_utc": "2026-12-03T230058Z",
+      "http_status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;charset=utf-8",
+      "bytes": 1062342,
+      "sha256": "f78d50e8d77fe5ed9d04667d6875aefcf62b56380af7aceb2e90dce067981526",
+      "licence": "Open Government Licence v3.0"
+    }
+  ]
+}

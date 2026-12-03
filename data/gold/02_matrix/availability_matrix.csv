@@ -1,0 +1,22 @@
+row,reference_year,state,first_published,lag_days,available_as_at,planned,note,evidence,revised_since
+UK,mid-2024,published,2025-09-26,453.0,True,,"Full UK estimate by age, sex and area.",UK MYE mid-2024,Oct 2026
+UK,mid-2025,published,2026-10-01,458.0,True,,"Full UK estimate by age, sex and area. A provisional UK total-only figure came first, on 27 Nov 2025.",UK MYE mid-2025,
+UK,mid-2026,total only,2026-11-26,149.0,True,,"Provisional UK total, 69,564,000. Not available by subnational area, age or sex.","Provisional population estimate for the UK: mid-2026, Main points",
+England,mid-2024,published,2025-07-30,395.0,True,,"England and Wales estimates, published before the UK release.",E&W MYE mid-2024,Jul 2026
+England,mid-2025,published,2026-07-29,394.0,True,,"England and Wales estimates, published before the UK release.",E&W MYE mid-2025,
+England,mid-2026,planned,,,False,summer 2027,"ONS 'aim' (bulletin) / 'will publish' (Nov 2026 quarterly update), England and Wales.","Bulletin main points; Quarterly update Nov 2026, 'Summer 2027'",
+Region,mid-2024,published,2025-07-30,395.0,True,,"England and Wales estimates, published before the UK release.",E&W MYE mid-2024,Jul 2026
+Region,mid-2025,published,2026-07-29,394.0,True,,"England and Wales estimates, published before the UK release.",E&W MYE mid-2025,
+Region,mid-2026,planned,,,False,summer 2027,"ONS 'aim' (bulletin) / 'will publish' (Nov 2026 quarterly update), England and Wales.","Bulletin main points; Quarterly update Nov 2026, 'Summer 2027'",
+ICB,mid-2024,published,2025-11-07,495.0,True,,"Small area release (OA, LSOA, MSOA, health geographies).",SAPE release incl. mid-2024,1 Dec 2026
+ICB,mid-2025,published,2026-12-01,519.0,True,,"Small area release (OA, LSOA, MSOA, health geographies).",SAPE release incl. mid-2025,
+ICB,mid-2026,not announced,,,False,no date (precedent: late 2027),"No ONS date. Precedent, mine: mid-2024 small-area came 100 days after LA; mid-2025, 125 days.",Quarterly update Nov 2026 has no mid-2026 small-area item,
+Local authority,mid-2024,published,2025-07-30,395.0,True,,"England and Wales estimates, published before the UK release.",E&W MYE mid-2024,Jul 2026
+Local authority,mid-2025,published,2026-07-29,394.0,True,,"England and Wales estimates, published before the UK release.",E&W MYE mid-2025,
+Local authority,mid-2026,planned,,,False,summer 2027,"ONS 'aim' (bulletin) / 'will publish' (Nov 2026 quarterly update), England and Wales.","Bulletin main points; Quarterly update Nov 2026, 'Summer 2027'",
+MSOA,mid-2024,published,2025-11-07,495.0,True,,"Small area release (OA, LSOA, MSOA, health geographies).",SAPE release incl. mid-2024,1 Dec 2026
+MSOA,mid-2025,published,2026-12-01,519.0,True,,"Small area release (OA, LSOA, MSOA, health geographies).",SAPE release incl. mid-2025,
+MSOA,mid-2026,not announced,,,False,no date (precedent: late 2027),"No ONS date. Precedent, mine: mid-2024 small-area came 100 days after LA; mid-2025, 125 days.",Quarterly update Nov 2026 has no mid-2026 small-area item,
+Single year of age × sex (LA),mid-2024,published,2025-07-30,395.0,True,,"England and Wales estimates, published before the UK release.",E&W MYE mid-2024,Jul 2026
+Single year of age × sex (LA),mid-2025,published,2026-07-29,394.0,True,,"England and Wales estimates, published before the UK release.",E&W MYE mid-2025,
+Single year of age × sex (LA),mid-2026,planned,,,False,summer 2027,"ONS 'aim' (bulletin) / 'will publish' (Nov 2026 quarterly update), England and Wales.","Bulletin main points; Quarterly update Nov 2026, 'Summer 2027'",

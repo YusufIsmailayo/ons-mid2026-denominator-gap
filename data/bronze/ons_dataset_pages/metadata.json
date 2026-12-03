@@ -1,0 +1,70 @@
+{
+  "fetches": [
+    {
+      "file": "ds_uk_mye__fetched_2026-12-03T230010Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesforukenglandandwalesscotlandandnorthernireland",
+      "description": "Dataset page: Estimates of the population for the UK, England, Wales, Scotland and Northern Ireland.",
+      "fetched_utc": "2026-12-03T230010Z",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 129277,
+      "sha256": "cb1a0bc5c41df93362f85fc181f209ae2e82ef40f1b1214bbce1821c06364271",
+      "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "ds_msoa_accredited__fetched_2026-12-03T230013Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimatesnationalstatistics",
+      "description": "Dataset page: MSOA population estimates (accredited official statistics, five-year age groups by sex).",
+      "fetched_utc": "2026-12-03T230013Z",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 76216,
+      "sha256": "69ea9114dca933d82c78f845baff2a0a7f28a914da0ee5b1bee263e2cf86fbdc",
+      "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "ds_health_geographies__fetched_2026-12-03T230016Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/clinicalcommissioninggroupmidyearpopulationestimates",
+      "description": "Dataset page: health geographies population estimates (SICBL, ICB, NHS England region).",
+      "fetched_utc": "2026-12-03T230016Z",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 92546,
+      "sha256": "1dc8e8dc95457301dc63f5302190d430af21b62666abf78ddf52f18ba20f3f7d",
+      "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "ds_uk_mye__fetched_2026-12-03T230044Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesforukenglandandwalesscotlandandnorthernireland",
+      "description": "Dataset page: Estimates of the population for the UK, England, Wales, Scotland and Northern Ireland.",
+      "fetched_utc": "2026-12-03T230044Z",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 129277,
+      "sha256": "45663467c4485633650dbdfebfef3d266c23ecd6ad512ad6d121a66cf330202a",
+      "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "ds_msoa_accredited__fetched_2026-12-03T230047Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimatesnationalstatistics",
+      "description": "Dataset page: MSOA population estimates (accredited official statistics, five-year age groups by sex).",
+      "fetched_utc": "2026-12-03T230047Z",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 76216,
+      "sha256": "025d6443af3f699973ab6f3c949b104f5435d03809995a6460ac8fd40a6afd03",
+      "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "ds_health_geographies__fetched_2026-12-03T230051Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/clinicalcommissioninggroupmidyearpopulationestimates",
+      "description": "Dataset page: health geographies population estimates (SICBL, ICB, NHS England region).",
+      "fetched_utc": "2026-12-03T230051Z",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 92546,
+      "sha256": "1bd76ad41035c0f8a6f949ccde58b23ecfdf564781abad571d24fc4213a10670",
+      "licence": "Open Government Licence v3.0"
+    }
+  ]
+}

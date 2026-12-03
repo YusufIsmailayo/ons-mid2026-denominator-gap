@@ -1,0 +1,15 @@
+{
+  "fetches": [
+    {
+      "file": "quarterly_update_nov2026__fetched_2026-12-03T230020Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/articles/quarterlyupdateonpopulationandmigrationstatistics/november2026",
+      "description": "Quarterly update on population and migration statistics: November 2026 (16 Nov 2026). Forward release plan.",
+      "fetched_utc": "2026-12-03T230020Z",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 64673,
+      "sha256": "0dcb6df5459b59765c1341b9834ee5c7cc168a2f8abef208ce932643b38f93dd",
+      "licence": "Open Government Licence v3.0"
+    }
+  ]
+}

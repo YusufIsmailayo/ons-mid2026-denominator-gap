@@ -1,0 +1,26 @@
+{
+  "fetches": [
+    {
+      "file": "sape_mid2025_revised_mid2022_to_mid2024__fetched_2026-12-03T230003Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualsmallareapopulationestimates/mid2025revisedmid2022tomid2024",
+      "description": "Small area population estimates, England and Wales: mid-2025, revised mid-2022 to mid-2024 (1 Dec 2026).",
+      "fetched_utc": "2026-12-03T230003Z",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 63398,
+      "sha256": "44b4da8143cb2d87eba66407f99487d4c5f3db62ebbade7f078fb734c8e57065",
+      "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "sape_mid2023_mid2024_revised_mid2022__fetched_2026-12-03T230006Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualsmallareapopulationestimates/mid2023andmid2024revisedmid2022",
+      "description": "Small area population estimates, England and Wales: mid-2023 and mid-2024, revised mid-2022 (7 Nov 2025).",
+      "fetched_utc": "2026-12-03T230006Z",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 64044,
+      "sha256": "86dcf484c5c439ddbcae4afcf1d664c67a040b492725c2d396ce22c7e3640940",
+      "licence": "Open Government Licence v3.0"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "fetches": [
+    {
+      "file": "ukpop__fetched_2026-12-03T225719Z.csv",
+      "url": "https://www.ons.gov.uk/generator?format=csv&uri=/peoplepopulationandcommunity/populationandmigration/populationestimates/timeseries/ukpop/pop",
+      "description": "UKPOP: United Kingdom population mid-year estimate, CSV download.",
+      "fetched_utc": "2026-12-03T225719Z",
+      "http_status": 200,
+      "content_type": "application/octet-stream;charset=utf-8",
+      "bytes": 1799,
+      "sha256": "809888b166d68e9888da4a072c1714245321477456a17528692393699d443844",
+      "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "ukpop_data__fetched_2026-12-03T225722Z.json",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/timeseries/ukpop/pop/data",
+      "description": "UKPOP as JSON, which carries the release date and next-release metadata the CSV omits.",
+      "fetched_utc": "2026-12-03T225722Z",
+      "http_status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "bytes": 12827,
+      "sha256": "208d01e7ff0a31c6693ebf1c71be404c0127e1943a1ea45ae01501c5c2093dbf",
+      "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "ukpop_page__fetched_2026-12-03T225725Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/timeseries/ukpop/pop",
+      "description": "UKPOP time-series web page.",
+      "fetched_utc": "2026-12-03T225725Z",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 69820,
+      "sha256": "d11de32f9e2d8d72360d1748230f8342421a1e5e7b3f3038a6833e89db8e8bd4",
+      "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "ukpop_data__fetched_2026-12-03T230041Z.json",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/timeseries/ukpop/pop/data",
+      "description": "UKPOP as JSON, which carries the release date and next-release metadata the CSV omits.",
+      "fetched_utc": "2026-12-03T230041Z",
+      "http_status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "bytes": 12827,
+      "sha256": "208d01e7ff0a31c6693ebf1c71be404c0127e1943a1ea45ae01501c5c2093dbf",
+      "licence": "Open Government Licence v3.0"
+    }
+  ]
+}

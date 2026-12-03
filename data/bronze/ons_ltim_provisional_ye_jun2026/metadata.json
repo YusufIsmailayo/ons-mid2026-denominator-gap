@@ -1,0 +1,15 @@
+{
+  "fetches": [
+    {
+      "file": "ltim_provisional_ye_jun2026__fetched_2026-12-03T225708Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/longterminternationalmigrationprovisional/yearendingjune2026",
+      "description": "Long-term international migration, provisional: year ending June 2026 (26 Nov 2026). Source of net migration 77,000.",
+      "fetched_utc": "2026-12-03T225708Z",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 127837,
+      "sha256": "e1ba3b5c2b24fa43c675b8fded7211f063ee58eeaca425faba19e02c0531340d",
+      "licence": "Open Government Licence v3.0"
+    }
+  ]
+}

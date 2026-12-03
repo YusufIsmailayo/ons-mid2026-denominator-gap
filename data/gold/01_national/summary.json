@@ -1,0 +1,18 @@
+{
+  "provisional_mid2026_total": 69564000,
+  "components_mid2026": {
+    "births": 646000,
+    "deaths": 643000,
+    "net_migration": 77000,
+    "change": 80000
+  },
+  "base_mid2025_rounded": 69484000,
+  "ukpop_2025": 69483900,
+  "ukpop_2026": 69564000,
+  "mid2025_unrounded": 69483939,
+  "provisional_mid2025": 69487000,
+  "provisional_minus_final_mid2025": 3061,
+  "provisional_minus_final_pct": 0.0044,
+  "load_bearing_quote": "This provisional estimate of the UK population is not available by subnational area, age or sex.",
+  "quote_source": "provisional_pop_estimate_uk_mid2026__fetched_2026-12-03T225707Z.html"
+}

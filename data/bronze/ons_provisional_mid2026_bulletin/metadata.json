@@ -1,0 +1,37 @@
+{
+  "fetches": [
+    {
+      "file": "provisional_pop_estimate_uk_mid2026__fetched_2026-12-03T225707Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/provisionalpopulationestimatefortheuk/mid2026",
+      "description": "Provisional population estimate for the UK: mid-2026 (released 26 Nov 2026). Load-bearing quote is in section 1.",
+      "fetched_utc": "2026-12-03T225707Z",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 43883,
+      "sha256": "558bbe9abde640a4c9c253cb48bcf735aed86272c40a08a9cfb9268a482fdc0e",
+      "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "provisional_pop_estimate_uk_mid2026_pdf__fetched_2026-12-03T225707Z.pdf",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/provisionalpopulationestimatefortheuk/mid2026/pdf",
+      "description": "PDF rendering of the same bulletin, kept as a second, print-stable copy of the wording.",
+      "fetched_utc": "2026-12-03T225707Z",
+      "http_status": 200,
+      "content_type": "application/pdf;charset=utf-8",
+      "bytes": 9504,
+      "sha256": "ca60da96660141625f1cca87447c4b0fb65ac285df586a1be0a92b2e7ff36df5",
+      "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "provisional_pop_estimate_uk_mid2026__fetched_2026-12-03T225413Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/provisionalpopulationestimatefortheuk/mid2026",
+      "description": "Provisional population estimate for the UK: mid-2026 (released 26 Nov 2026). Load-bearing quote is in section 1. Step 1 snapshot, fetched with curl.",
+      "fetched_utc": "2026-12-03T225413Z",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 43855,
+      "sha256": "821aa77caae81e7dcecbc63aee0fe20d96c08d18732fed081bd412a6ef81c7fa",
+      "licence": "Open Government Licence v3.0"
+    }
+  ]
+}
