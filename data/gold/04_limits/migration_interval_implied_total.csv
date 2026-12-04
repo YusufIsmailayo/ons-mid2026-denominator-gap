@@ -1,0 +1,4 @@
+bound,net_migration,implied_total,vs_published,vs_published_pct
+lower (90%),31000,69518000,-46000,-0.066
+published,77000,69564000,0,0.0
+upper (90%),128000,69615000,51000,0.073
