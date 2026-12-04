@@ -10,6 +10,17 @@
       "bytes": 64673,
       "sha256": "0dcb6df5459b59765c1341b9834ee5c7cc168a2f8abef208ce932643b38f93dd",
       "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "quarterly_update_nov2026__fetched_2026-12-04T180641Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/articles/quarterlyupdateonpopulationandmigrationstatistics/november2026",
+      "description": "Quarterly update on population and migration statistics: November 2026 (16 Nov 2026). Forward release plan.",
+      "fetched_utc": "2026-12-04T180641Z",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 64673,
+      "sha256": "1964100fa6819300e4899094828e5cad42c13239d278b77eb6c2020d71b844e6",
+      "licence": "Open Government Licence v3.0"
     }
   ]
 }

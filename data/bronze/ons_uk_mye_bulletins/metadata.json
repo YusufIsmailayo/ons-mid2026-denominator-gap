@@ -10,6 +10,17 @@
       "bytes": 80203,
       "sha256": "982f9d0471f7314e218a27a6822136b6ea9720a784c8454e299e25bbd598ffcb",
       "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "uk_mye_mid2024__fetched_2026-12-04T180603Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/mid2024",
+      "description": "Population estimates for the UK, England, Wales, Scotland and Northern Ireland: mid-2024 (26 Sep 2025).",
+      "fetched_utc": "2026-12-04T180603Z",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 80203,
+      "sha256": "5e95dee5ed8c876c411cb9fe214514fc3d54e36c58e8863d71ad5863e56aaeaf",
+      "licence": "Open Government Licence v3.0"
     }
   ]
 }

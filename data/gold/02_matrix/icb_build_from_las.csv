@@ -1,0 +1,37 @@
+ICB26CD,ICB26NM,las,split_las,buildable_from_whole_las
+E54000008,NHS Cheshire and Merseyside Integrated Care Board,9,0,True
+E54000010,NHS Staffordshire and Stoke-on-Trent Integrated Care Board,9,0,True
+E54000011,"NHS Shropshire, Telford and Wrekin Integrated Care Board",2,0,True
+E54000013,NHS Lincolnshire Integrated Care Board,7,0,True
+E54000015,"NHS Leicester, Leicestershire and Rutland Integrated Care Board",9,0,True
+E54000018,NHS Coventry and Warwickshire Integrated Care Board,6,0,True
+E54000019,NHS Herefordshire and Worcestershire Integrated Care Board,7,0,True
+E54000029,NHS North East London Integrated Care Board,8,0,True
+E54000030,NHS South East London Integrated Care Board,6,0,True
+E54000031,NHS South West London Integrated Care Board,6,0,True
+E54000032,NHS Kent and Medway Integrated Care Board,13,0,True
+E54000036,NHS Cornwall and the Isles of Scilly Integrated Care Board,2,0,True
+E54000037,NHS Devon Integrated Care Board,10,0,True
+E54000038,NHS Somerset Integrated Care Board,1,0,True
+E54000039,"NHS Bristol, North Somerset and South Gloucestershire Integrated Care Board",3,0,True
+E54000040,"NHS Bath and North East Somerset, Swindon and Wiltshire Integrated Care Board",4,1,False
+E54000041,NHS Dorset Integrated Care Board,2,0,True
+E54000043,NHS Gloucestershire Integrated Care Board,6,0,True
+E54000048,NHS Lancashire and South Cumbria Integrated Care Board,17,3,False
+E54000050,NHS North East and North Cumbria Integrated Care Board,14,2,False
+E54000051,NHS Humber and North Yorkshire Integrated Care Board,6,1,False
+E54000054,NHS West Yorkshire Integrated Care Board,6,1,False
+E54000055,NHS Birmingham and Solihull Integrated Care Board,2,0,True
+E54000057,NHS Greater Manchester Integrated Care Board,10,0,True
+E54000058,NHS Derby and Derbyshire Integrated Care Board,9,0,True
+E54000059,NHS Northamptonshire Integrated Care Board,2,0,True
+E54000060,NHS Nottingham and Nottinghamshire Integrated Care Board,8,0,True
+E54000061,NHS South Yorkshire Integrated Care Board,4,0,True
+E54000062,NHS Black Country Integrated Care Board,4,0,True
+E54000065,NHS Central East Integrated Care Board,21,1,False
+E54000066,NHS Essex Integrated Care Board,14,0,True
+E54000067,NHS Hampshire and Isle of Wight Integrated Care Board,14,0,True
+E54000068,NHS Norfolk and Suffolk Integrated Care Board,12,0,True
+E54000069,NHS Surrey and Sussex Integrated Care Board,24,0,True
+E54000070,NHS Thames Valley Integrated Care Board,12,2,False
+E54000071,NHS West and North London Integrated Care Board,13,0,True

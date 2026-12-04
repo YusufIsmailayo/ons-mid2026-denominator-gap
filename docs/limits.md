@@ -10,7 +10,7 @@ Half the year's births are counted from registrations ONS hasn't finalised.
 
 > "more complete data on births; the birth estimates used in this release are based on provisional data from 1 January to 30 June 2026"
 
-Source: Provisional population estimate for the UK: mid-2026 (26 Nov 2026). Snapshot `ons_provisional_mid2026_bulletin/provisional_pop_estimate_uk_mid2026__fetched_2026-12-03T225707Z.html` (SHA-256 `558bbe9abde6…`).
+Source: Provisional population estimate for the UK: mid-2026 (26 Nov 2026). Snapshot `ons_provisional_mid2026_bulletin/provisional_pop_estimate_uk_mid2026__fetched_2026-12-04T180517Z.html` (SHA-256 `728c365c47f7…`).
 
 *For anyone computing a rate:* Last year provisional births moved -600 when finalised: small against 69 million.
 
@@ -20,7 +20,7 @@ Deaths are counted by when they were registered, not when they happened; late re
 
 > "adjustments to the number of deaths, by date of occurrence, to account for late registrations"
 
-Source: Provisional population estimate for the UK: mid-2026 (26 Nov 2026). Snapshot `ons_provisional_mid2026_bulletin/provisional_pop_estimate_uk_mid2026__fetched_2026-12-03T225707Z.html` (SHA-256 `558bbe9abde6…`).
+Source: Provisional population estimate for the UK: mid-2026 (26 Nov 2026). Snapshot `ons_provisional_mid2026_bulletin/provisional_pop_estimate_uk_mid2026__fetched_2026-12-04T180517Z.html` (SHA-256 `728c365c47f7…`).
 
 *For anyone computing a rate:* Last year provisional deaths moved -3,500 when finalised: larger than births, still under 0.01% of the total.
 
@@ -30,7 +30,7 @@ The UK total uses a migration figure for Northern Ireland that will be replaced 
 
 > "official estimates of international migration for Northern Ireland"
 
-Source: Provisional population estimate for the UK: mid-2026 (26 Nov 2026). Snapshot `ons_provisional_mid2026_bulletin/provisional_pop_estimate_uk_mid2026__fetched_2026-12-03T225707Z.html` (SHA-256 `558bbe9abde6…`).
+Source: Provisional population estimate for the UK: mid-2026 (26 Nov 2026). Snapshot `ons_provisional_mid2026_bulletin/provisional_pop_estimate_uk_mid2026__fetched_2026-12-04T180517Z.html` (SHA-256 `728c365c47f7…`).
 
 *For anyone computing a rate:* Affects the UK total; irrelevant to an England-only rate, which has no mid-2026 denominator anyway.
 
@@ -40,7 +40,7 @@ The last four years of the line will move, so today's trend is provisional at bo
 
 > "revisions to mid-year estimates for mid-2022 to mid-2025 reflecting the latest long-term international estimates."
 
-Source: Provisional population estimate for the UK: mid-2026 (26 Nov 2026). Snapshot `ons_provisional_mid2026_bulletin/provisional_pop_estimate_uk_mid2026__fetched_2026-12-03T225707Z.html` (SHA-256 `558bbe9abde6…`).
+Source: Provisional population estimate for the UK: mid-2026 (26 Nov 2026). Snapshot `ons_provisional_mid2026_bulletin/provisional_pop_estimate_uk_mid2026__fetched_2026-12-04T180517Z.html` (SHA-256 `728c365c47f7…`).
 
 *For anyone computing a rate:* Any year-on-year comparison using mid-2022 onwards may change.
 
@@ -52,7 +52,7 @@ Movements of home and foreign armed forces in the year aren't in this figure yet
 
 > "changes in the number of home and foreign armed forces personnel for YE 30 June 2026"
 
-Source: Provisional population estimate for the UK: mid-2026 (26 Nov 2026). Snapshot `ons_provisional_mid2026_bulletin/provisional_pop_estimate_uk_mid2026__fetched_2026-12-03T225707Z.html` (SHA-256 `558bbe9abde6…`).
+Source: Provisional population estimate for the UK: mid-2026 (26 Nov 2026). Snapshot `ons_provisional_mid2026_bulletin/provisional_pop_estimate_uk_mid2026__fetched_2026-12-04T180517Z.html` (SHA-256 `728c365c47f7…`).
 
 *For anyone computing a rate:* ONS doesn't give its size; it matters most for areas with large bases, a subnational question this figure can't answer.
 
@@ -62,7 +62,7 @@ The population estimate is accredited; the 77,000 it's built on is not.
 
 > "These statistics are labelled as "official statistics in development"."
 
-Source: Long-term international migration, provisional: YE June 2026 (26 Nov 2026). Snapshot `ons_ltim_provisional_ye_jun2026/ltim_provisional_ye_jun2026__fetched_2026-12-03T225708Z.html` (SHA-256 `e1ba3b5c2b24…`).
+Source: Long-term international migration, provisional: YE June 2026 (26 Nov 2026). Snapshot `ons_ltim_provisional_ye_jun2026/ltim_provisional_ye_jun2026__fetched_2026-12-04T180530Z.html` (SHA-256 `ec096163b29a…`).
 
 *For anyone computing a rate:* The biggest-moving component carries the weakest label.
 
@@ -72,7 +72,7 @@ ONS didn't have updated data for British nationals, so it projected further ahea
 
 > "British estimates are based on an extended 15-month projection, which is longer than we would usually use to produce these estimates."
 
-Source: Long-term international migration, provisional: YE June 2026 (26 Nov 2026). Snapshot `ons_ltim_provisional_ye_jun2026/ltim_provisional_ye_jun2026__fetched_2026-12-03T225708Z.html` (SHA-256 `e1ba3b5c2b24…`).
+Source: Long-term international migration, provisional: YE June 2026 (26 Nov 2026). Snapshot `ons_ltim_provisional_ye_jun2026/ltim_provisional_ye_jun2026__fetched_2026-12-04T180530Z.html` (SHA-256 `ec096163b29a…`).
 
 *For anyone computing a rate:* Raises the chance the 77,000 moves.
 
@@ -82,7 +82,7 @@ Held against fixed births, deaths and base, that moves the UK total by -46,000 t
 
 > "31,000 to 128,000 for net migration"
 
-Source: Long-term international migration, provisional: YE June 2026 (26 Nov 2026). Snapshot `ons_ltim_provisional_ye_jun2026/ltim_provisional_ye_jun2026__fetched_2026-12-03T225708Z.html` (SHA-256 `e1ba3b5c2b24…`).
+Source: Long-term international migration, provisional: YE June 2026 (26 Nov 2026). Snapshot `ons_ltim_provisional_ye_jun2026/ltim_provisional_ye_jun2026__fetched_2026-12-04T180530Z.html` (SHA-256 `ec096163b29a…`).
 
 *For anyone computing a rate:* Still small, but wider than last year's 0.0044% track record: don't describe this year's figure as 'accurate to 0.01%'.
 
@@ -92,7 +92,7 @@ Part of the migration feeding the mid-2025 base won't be final until May 2027.
 
 > "figures for some groups for the years ending March and June 2025 will remain provisional. Final standard revisions to these figures will be applied in the May 2027 release."
 
-Source: Quarterly update on population and migration statistics: November 2026 (16 Nov 2026). Snapshot `ons_quarterly_update_nov2026/quarterly_update_nov2026__fetched_2026-12-03T230020Z.html` (SHA-256 `0dcb6df5459b…`).
+Source: Quarterly update on population and migration statistics: November 2026 (16 Nov 2026). Snapshot `ons_quarterly_update_nov2026/quarterly_update_nov2026__fetched_2026-12-04T180641Z.html` (SHA-256 `1964100fa681…`).
 
 *For anyone computing a rate:* The base the 80,000 is added to can still move.
 
@@ -102,7 +102,7 @@ Don't set this UK total beside past local or regional figures as if they were on
 
 > "However, it should not be used for comparisons with estimates for smaller geographic areas in previous years."
 
-Source: Provisional population estimate for the UK: mid-2026 (26 Nov 2026). Snapshot `ons_provisional_mid2026_bulletin/provisional_pop_estimate_uk_mid2026__fetched_2026-12-03T225707Z.html` (SHA-256 `558bbe9abde6…`).
+Source: Provisional population estimate for the UK: mid-2026 (26 Nov 2026). Snapshot `ons_provisional_mid2026_bulletin/provisional_pop_estimate_uk_mid2026__fetched_2026-12-04T180517Z.html` (SHA-256 `728c365c47f7…`).
 
 *For anyone computing a rate:* Any local figure made by scaling mid-2025 estimates by national growth is the analyst's own estimate, not ONS's, and ONS cautions against the comparison.
 
@@ -112,7 +112,7 @@ The local denominators that do exist are least certain exactly where NHS analyst
 
 > "These estimates are subject to statistical uncertainty, particularly for smaller geographic areas and detailed age-sex breakdowns."
 
-Source: Population estimates for the UK, England, Wales, Scotland and Northern Ireland: mid-2025 (1 Oct 2026). Snapshot `ons_mye_mid2025_bulletin/pop_estimates_uk_mid2025__fetched_2026-12-03T225708Z.html` (SHA-256 `8b564f1a4654…`).
+Source: Population estimates for the UK, England, Wales, Scotland and Northern Ireland: mid-2025 (1 Oct 2026). Snapshot `ons_mye_mid2025_bulletin/pop_estimates_uk_mid2025__fetched_2026-12-04T180527Z.html` (SHA-256 `fc684b24ec8e…`).
 
 *For anyone computing a rate:* Small-area rates need intervals, not just a newer denominator.
 

@@ -10,6 +10,17 @@
       "bytes": 43200,
       "sha256": "89676d95cb017c73a62e96708b459f8261eccc37b61276b1c60aec6beca3d492",
       "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "provisional_pop_estimate_uk_mid2025__fetched_2026-12-04T180523Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/provisionalpopulationestimatefortheuk/mid2025",
+      "description": "Provisional population estimate for the UK: mid-2025 (Nov 2025). Source of the 69,487,000 provisional figure.",
+      "fetched_utc": "2026-12-04T180523Z",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 43200,
+      "sha256": "64acdc8aa5def16b7c2a3dfbbad0b3fad527d530082a7d55c9d8c4a00b904df1",
+      "licence": "Open Government Licence v3.0"
     }
   ]
 }

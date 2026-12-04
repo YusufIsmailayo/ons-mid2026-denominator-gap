@@ -65,6 +65,39 @@
       "bytes": 92546,
       "sha256": "1bd76ad41035c0f8a6f949ccde58b23ecfdf564781abad571d24fc4213a10670",
       "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "ds_uk_mye__fetched_2026-12-04T180613Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/populationestimatesforukenglandandwalesscotlandandnorthernireland",
+      "description": "Dataset page: Estimates of the population for the UK, England, Wales, Scotland and Northern Ireland.",
+      "fetched_utc": "2026-12-04T180613Z",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 129277,
+      "sha256": "ae6195b82e1da987efb3f8ff5682a1d10ddb403d9e8310efb883bcc9c08baa62",
+      "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "ds_msoa_accredited__fetched_2026-12-04T180617Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/middlesuperoutputareamidyearpopulationestimatesnationalstatistics",
+      "description": "Dataset page: MSOA population estimates (accredited official statistics, five-year age groups by sex).",
+      "fetched_utc": "2026-12-04T180617Z",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 76216,
+      "sha256": "bb3ec3d25277b1adf81f94fae35e84f38ba007411b32c4f2365b24d43b8f0299",
+      "licence": "Open Government Licence v3.0"
+    },
+    {
+      "file": "ds_health_geographies__fetched_2026-12-04T180620Z.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/datasets/clinicalcommissioninggroupmidyearpopulationestimates",
+      "description": "Dataset page: health geographies population estimates (SICBL, ICB, NHS England region).",
+      "fetched_utc": "2026-12-04T180620Z",
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 92546,
+      "sha256": "ebc0d510b1c89b288837319da635c2bddaef748ef490082357c2c9a6b2a7eb84",
+      "licence": "Open Government Licence v3.0"
     }
   ]
 }
