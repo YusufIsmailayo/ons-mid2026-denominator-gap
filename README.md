@@ -8,8 +8,10 @@ the 2026 reference year below the UK has no matching denominator yet.
 It is the companion to *Two Maps*: there, numerator and denominator sat on geographies that
 don't join; here, the denominator exists in principle but not yet in time.
 
-**Status:** steps 1–5 built: the quote, the numbers, the availability matrix, the UKPOP panel
-and a verbatim-sourced limits register. The article itself isn't written yet.
+**Status:** complete. The write-up is on Medium:
+[Good Enough for GDP, Not Good Enough for a Ward](https://medium.com/@yusufismail_91982/good-enough-for-gdp-not-good-enough-for-a-ward-eadf56ba14d7)
+(December 2026). I re-ran the whole pipeline against fresh ONS snapshots on 4 December 2026,
+before publishing; no number or quoted sentence had moved.
 
 ## What the data said (as at 3 December 2026)
 
@@ -32,12 +34,18 @@ and a verbatim-sourced limits register. The article itself isn't written yet.
 5. ONS plans mid-2026 local-authority estimates for summer 2027 ("aim" in the bulletin, "will
    publish" in the November quarterly update). There is **no announced date** for mid-2026 ICB or
    MSOA estimates; by precedent they followed LA estimates by 100 and 125 days.
-6. **This year's figure is less certain than last year's track record suggests.** ONS's 90%
-   revision interval for YE June 2026 net migration is 31,000 to 128,000. Holding everything else
-   fixed, that alone moves the UK total by −46,000 to +51,000 (about ±0.07%): still small, but
-   wider than last year's 0.0044%. The migration component is "official statistics in
+6. **Adding LAs up into ICBs works for 29 of 36 ICBs.** Five LAs (Buckinghamshire, Cumberland,
+   Westmorland and Furness, North Yorkshire, Vale of White Horse) straddle an ICB boundary, which
+   affects seven ICBs. Before counting, I check that the lookup's geography vintage matches the
+   estimates: Sheffield and Barnsley have new codes after a 2025 boundary change that ONS says the
+   mid-2025 estimates don't reflect. Both sit in South Yorkshire ICB, so ICB totals are unaffected.
+7. **Last year's close result isn't a guarantee for this year.** ONS's 90% revision interval for
+   YE June 2026 net migration is 31,000 to 128,000. Holding births, deaths and the base fixed,
+   that alone moves the UK total by −46,000 to +51,000 (about ±0.07%): still small for a national
+   total. That's a forward-looking sensitivity, not a forecast, so I don't compare it directly
+   with last year's observed 0.0044%. The migration component is "official statistics in
    development", and British nationals' figures rest on an extended 15-month projection.
-7. Fourteen limits are in [docs/limits.md](docs/limits.md): the four in the brief, seven more
+8. Fourteen limits are in [docs/limits.md](docs/limits.md): the four in the brief, seven more
    ONS states in the sources, and three this pipeline found. Every ONS quote is checked
    verbatim against its snapshot in code.
 
@@ -68,7 +76,7 @@ ingest saves new dated snapshots alongside the old ones; the notebooks read the 
 | `data/gold/01_national/` | Reconciliation checks, provisional-vs-final split |
 | `notebooks/03_ukpop_panel.ipynb` | Step 4: UKPOP with both provisional points and last year's revision. National only |
 | `notebooks/04_limits.ipynb` | Step 5: limits register; writes `docs/limits.md` |
-| `data/gold/02_matrix/` | The matrix (CSV/Parquet/PNG), grain profile, lookup cross-check, LAs split across ICBs |
+| `data/gold/02_matrix/` | The matrix (CSV/Parquet/PNG), grain profile, lookup cross-check, LAs split across ICBs, which ICBs can be built from whole LAs |
 | `data/gold/03_ukpop/` | UKPOP panel (PNG) and the plotted points |
 | `data/gold/04_limits/` | Limits register, migration-interval arithmetic, last year's component revisions |
 
